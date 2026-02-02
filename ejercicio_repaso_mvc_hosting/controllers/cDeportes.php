@@ -50,7 +50,7 @@
                     $nombreArchivo = $nombre . "." . $extension; //le ponemos el nombre del deporte
                     $rutaServidor = $carpeta . "/" . $nombreArchivo; //ruta completa
 
-                    if (move_uploaded_file($_FILES['imagen']['tmp_name'], $rutaServidor)) { //función que añade la imagen a la carpeta
+                    if (move_uploaded_file($_FILES['imagen']['tmp_name'], $rutaServidor)) { //función que añade la imagen a la carpeta de la carpeta temporal (tmp_name) a la carpeta del servidor ($rutaServidor)
                         $imagen = "imagenes/deportes/" . $nombreArchivo;
                     } else {
                         $this->mensaje = "Error al subir la imagen";
@@ -149,4 +149,5 @@
         return $resultado;
     }*/
 }
+
 ?>
